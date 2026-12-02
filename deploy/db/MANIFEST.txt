@@ -1,0 +1,11 @@
+Xuất lúc: 2026-12-02 10:50:23 +0700
+Mã nguồn: 6afa43c
+Alembic: 0010
+Kích thước: 332K CSDL, 3.1M tệp
+Số dòng các bảng chính:
+  tenant: 4
+  app_user: 35
+  feedback_ticket: 187
+  indicator_value: 210
+  stored_file: 24
+  audit_log: 3558

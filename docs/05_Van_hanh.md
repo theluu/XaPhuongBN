@@ -24,6 +24,7 @@ Triển khai tại Trung tâm dữ liệu không có Internet: cấu hình nền
 - Row-Level Security bật trên mọi bảng nghiệp vụ; nhật ký `audit_log` chặn UPDATE/DELETE/TRUNCATE bằng trigger.
 
 ## Sao lưu, khôi phục
+- Gói dữ liệu bàn giao (đưa lên git, đã xóa mật khẩu/khóa 2 lớp): `./scripts/export-db.sh` → `deploy/db/`; nạp vào máy mới: `./scripts/import-db.sh local|staging`.
 - `./scripts/backup.sh`: pg_dump + tệp đính kèm, mã hóa GPG, giữ 30 bản. Đặt cron hằng ngày, ví dụ `0 2 * * * cd /opt/ioc-xp && ./scripts/backup.sh`.
 - `./scripts/restore.sh <tệp>`: hỏi xác nhận rồi ghi đè. **Diễn tập khôi phục hằng tháng trên staging.**
 
